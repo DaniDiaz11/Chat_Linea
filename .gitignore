@@ -1,0 +1,20 @@
+# Angular
+Frontend/plantilla_msg/node_modules/
+Frontend/plantilla_msg/dist/
+Frontend/plantilla_msg/.angular/
+
+# Backend
+Socket-server1/node_modules/
+Socket-server1/dist/
+Socket-server1/dist
+
+# Variables de entorno
+Socket-server1/.env
+Frontend/plantilla_msg/.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

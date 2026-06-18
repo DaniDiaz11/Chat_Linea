@@ -1,0 +1,33 @@
+<div class="app">
+
+  <main class="chat-container">
+
+    <div class="chat-header">
+      <div class="avatar large"></div>
+      <div class="user-info">
+        <h2>{{ socketService.username }}</h2>
+        <span>Activo ahora</span>
+      </div>
+    </div>
+
+    <div class="messages">
+      <div
+        *ngFor="let msg of mensajes"
+        [class]="msg.de === socketService.username ? 'message sent' : 'message received'">
+        <small><strong>{{ msg.de }}</strong></small>
+        <p>{{ msg.cuerpo }}</p>
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input
+        type="text"
+        [(ngModel)]="textoInput"
+        (keyup.enter)="enviar()"
+        placeholder="Escribe un mensaje...">
+      <button (click)="enviar()">Enviar</button>
+    </div>
+
+  </main>
+
+</div>
